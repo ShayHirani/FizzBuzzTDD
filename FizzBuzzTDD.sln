@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzzTDD.App", "FizzBuzzTDD.App\FizzBuzzTDD.App.csproj", "{885C4D50-CD69-4265-86C6-ACB319AF157C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FizzBuzzTDD.Tests", "FizzBuzzTDD.Tests\FizzBuzzTDD.Tests.csproj", "{7D07CF24-C487-4DD1-81F0-3F929CB7F371}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{885C4D50-CD69-4265-86C6-ACB319AF157C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{885C4D50-CD69-4265-86C6-ACB319AF157C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{885C4D50-CD69-4265-86C6-ACB319AF157C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{885C4D50-CD69-4265-86C6-ACB319AF157C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D07CF24-C487-4DD1-81F0-3F929CB7F371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D07CF24-C487-4DD1-81F0-3F929CB7F371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D07CF24-C487-4DD1-81F0-3F929CB7F371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D07CF24-C487-4DD1-81F0-3F929CB7F371}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F4E7DE0-7F27-4CF6-BB29-75DC04E12868}
+	EndGlobalSection
+EndGlobal
